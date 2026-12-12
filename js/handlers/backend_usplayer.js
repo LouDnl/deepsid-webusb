@@ -4,7 +4,7 @@
 // A cycle exact C64 in the page: 6510, both CIAs, the VIC and the real KERNAL
 // and BASIC ROMs, running the tune's own driver rather than interpreting it.
 // The same player runs the command line tool, the USBSID-Pico firmware's onboard
-// player and https://usbsid.loudai.nl.
+// player and https://usbsid.nl.
 //
 // Five outputs, chosen in "Advanced settings" or in top. The "reSIDfp
 // (usPlayer)" SID handler ('usplayfp') is this player fixed to audio, listed
